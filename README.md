@@ -396,7 +396,8 @@ This project is licensed under the ISC License.
 
 For issues and questions:
 - Open an issue on GitHub
-- Email: support@example.com
+- phone no: +91-7310839922
+- Email: adamyakumar2307@gmail.com
 
 ## 🎯 Roadmap
 
