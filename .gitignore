@@ -1,0 +1,44 @@
+# dependencies
+node_modules/
+
+# environment variables
+.env
+
+# uploads
+uploads/
+
+# logs
+logs/
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# coverage
+coverage/
+
+# build files
+dist/
+build/
+
+# temp files
+temp/
+tmp/
+
+
+package-lock.json
+
+# nodemon cache
+.nodemon
+
+# mongo dump
+dump/
+
+# generated files
+*.pdf
